@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Tabark Tamer Zahran, frontend developer.">
+  <title>Contact | Tabark Tamer Zahran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html">Tabark Tamer Zahran</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contact-main">
+    <div class="container contact-page">
+      <header class="contact-heading">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact Me</h1>
+        <p>Have a question or want to work together? Send me a message or connect on social media.</p>
+      </header>
+
+      <div class="contact-layout">
+        <section class="contact-panel" aria-labelledby="contact-form-title">
+          <h2 id="contact-form-title">Send a Message</h2>
+          <form class="contact-form" method="post" aria-describedby="form-note">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button class="button" type="submit">Submit</button>
+            <p class="form-note" id="form-note">
+              This form is a frontend interface and is not connected to a message service yet.
+            </p>
+          </form>
+        </section>
+
+        <section class="contact-panel" aria-labelledby="social-title">
+          <h2 id="social-title">Connect with Me</h2>
+          <p class="contact-intro">Find me on LinkedIn and GitHub.</p>
+          <div class="social-links">
+            <a
+              class="social-link"
+              href="https://www.linkedin.com/in/tabark-tamer-30a639421?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+              target="_blank"
+              rel="noopener noreferrer"
+            >LinkedIn Profile <span>Opens in a new tab</span></a>
+            <a
+              class="social-link"
+              href="https://github.com/tabarktamer2-gif"
+              target="_blank"
+              rel="noopener noreferrer"
+            >GitHub Profile <span>Opens in a new tab</span></a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Tabark Tamer Zahran. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

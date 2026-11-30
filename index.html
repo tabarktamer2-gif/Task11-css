@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Tamer, a frontend developer crafting interactive digital experiences.">
+  <title>T. Tamer | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#home" aria-label="T. Tamer, home">
+        <span class="brand-initial">T.</span> Tamer
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home" aria-current="page">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section page-section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend Developer <span class="eyebrow-divider">/</span> Digital Craft</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="hero-initial">T.</span>
+            <span class="hero-name">Tamer</span>
+          </h1>
+          <p class="hero-description">
+            I build thoughtful interfaces and interactive digital experiences
+            that make the web feel intuitive, engaging, and refined.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#projects">View My Work</a>
+            <a class="button button-outline" href="#contact">Let's Connect</a>
+          </div>
+          <p class="hero-caption">Design-minded. Detail-driven. Always curious.</p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="gem-aura"></div>
+          <span class="gem-orbit gem-orbit-one"></span>
+          <span class="gem-orbit gem-orbit-two"></span>
+          <svg class="hero-gem" viewBox="0 0 500 500" focusable="false">
+            <defs>
+              <linearGradient id="gem-base" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F4B8D8" stop-opacity="0.9"/>
+                <stop offset="0.48" stop-color="#C97CA8" stop-opacity="0.82"/>
+                <stop offset="1" stop-color="#1A0E24" stop-opacity="0.98"/>
+              </linearGradient>
+              <linearGradient id="gem-facet-light" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F9EEF5" stop-opacity="0.76"/>
+                <stop offset="1" stop-color="#F4B8D8" stop-opacity="0.12"/>
+              </linearGradient>
+              <linearGradient id="gem-facet-rose" x1="0" y1="0" x2="0.8" y2="1">
+                <stop offset="0" stop-color="#F4B8D8" stop-opacity="0.68"/>
+                <stop offset="1" stop-color="#C97CA8" stop-opacity="0.15"/>
+              </linearGradient>
+              <linearGradient id="gem-facet-night" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#C97CA8" stop-opacity="0.4"/>
+                <stop offset="1" stop-color="#120A18" stop-opacity="0.92"/>
+              </linearGradient>
+              <filter id="gem-shadow" x="-35%" y="-35%" width="170%" height="170%">
+                <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="blur"/>
+                <feFlood flood-color="#C97CA8" flood-opacity="0.4"/>
+                <feComposite in2="blur" operator="in"/>
+                <feMerge>
+                  <feMergeNode/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <g filter="url(#gem-shadow)" stroke="#F4B8D8" stroke-opacity="0.62" stroke-width="1.5">
+              <path d="M250 38 382 105 448 207 370 365 250 458 130 365 52 207 118 105Z" fill="url(#gem-base)"/>
+              <path d="m118 105 132-67-35 153-163 16Z" fill="url(#gem-facet-light)"/>
+              <path d="m250 38 132 67-66 102-101-16Z" fill="url(#gem-facet-rose)"/>
+              <path d="m118 105 132 86-199 16Z" fill="#F4B8D8" fill-opacity="0.28"/>
+              <path d="m382 105 66 102-198-16Z" fill="url(#gem-facet-light)"/>
+              <path d="m52 207 199-16-121 174Z" fill="url(#gem-facet-night)"/>
+              <path d="m251 191 199 16-80 158Z" fill="#1A0E24" fill-opacity="0.72"/>
+              <path d="m251 191 119 174-120 93-120-93Z" fill="url(#gem-facet-rose)"/>
+              <path d="m52 207 78 158 121 93-92-210Z" fill="#F4B8D8" fill-opacity="0.18"/>
+              <path d="m448 207-78 158-120 93 92-210Z" fill="url(#gem-facet-night)"/>
+              <path d="m250 38 1 420M52 207h396M118 105l252 260M382 105 130 365" fill="none" stroke="#F9EEF5" stroke-opacity="0.34"/>
+            </g>
+            <g fill="#F9EEF5">
+              <circle cx="106" cy="82" r="3" opacity="0.9"/>
+              <circle cx="408" cy="147" r="2.5" opacity="0.8"/>
+              <circle cx="363" cy="404" r="2" opacity="0.75"/>
+              <path d="M78 310h18m-9-9v18M399 298h14m-7-7v14" opacity="0.72"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span>Scroll to discover</span><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="page-section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">Curiosity meets <span>craft.</span></h2>
+        </header>
+
+        <div class="about-layout">
+          <figure class="portrait-frame">
+            <img src="image/profile.jpg" alt="Tabark Tamer Zahran">
+            <figcaption>Tabark Tamer Zahran</figcaption>
+          </figure>
+
+          <div class="about-content">
+            <p class="about-lead">
+              I'm passionate about Front-End Development and creating thoughtful,
+              engaging web experiences.
+            </p>
+            <p class="section-copy">
+              I enjoy transforming ideas into clean, responsive interfaces with
+              a focus on accessibility, usability, and detail. I’m always
+              learning and exploring ways to make the web more intuitive for
+              everyone.
+            </p>
+
+            <article class="education-panel">
+              <p class="eyebrow">Education</p>
+              <h3>Bachelor's in Computer Science &amp; Educational Technology</h3>
+              <p>Damietta University</p>
+            </article>
+
+            <div class="skills-block">
+              <p class="eyebrow">Core Skills</p>
+              <ul class="skill-tags">
+                <li>HTML5 &amp; CSS3</li>
+                <li>Responsive Design</li>
+                <li>JavaScript &amp; React</li>
+                <li>Git &amp; GitHub</li>
+                <li>Vercel Deployment</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-title">Projects with <span>purpose.</span></h2>
+          </div>
+          <p class="section-copy">A selection of responsive interfaces and digital experiences.</p>
+        </header>
+
+        <div class="portfolio-project-grid">
+          <article class="portfolio-project-card">
+            <a class="portfolio-project-image" href="project-1-details.html" aria-label="View Cara E-Commerce Storefront project details">
+              <img src="image/project1.jpg" alt="Cara storefront with a seasonal product promotion">
+              <span class="project-number">01</span>
+            </a>
+            <div class="portfolio-project-content">
+              <p class="project-category">E-Commerce</p>
+              <h3>Cara E-Commerce Storefront</h3>
+              <p>A responsive storefront for showcasing products and seasonal offers with a polished shopping experience.</p>
+              <div class="project-actions">
+                <a class="text-link" href="project-1-details.html">Project Details <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://tabarktamer2-gif.github.io/task-css10/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-project-card">
+            <a class="portfolio-project-image" href="https://tabarktamer2-gif.github.io/challenge-css/" target="_blank" rel="noopener noreferrer" aria-label="Open Yummy Restaurant Website live demo">
+              <img src="image/project2.jpg" alt="Yummy restaurant website featuring a featured dish">
+              <span class="project-number">02</span>
+            </a>
+            <div class="portfolio-project-content">
+              <p class="project-category">Restaurant</p>
+              <h3>Yummy Restaurant Website</h3>
+              <p>A welcoming restaurant website for presenting signature dishes and making table reservations.</p>
+              <div class="project-actions">
+                <a class="text-link" href="https://tabarktamer2-gif.github.io/challenge-css/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-project-card">
+            <a class="portfolio-project-image" href="https://tabarktamer2-gif.github.io/task-css-8/" target="_blank" rel="noopener noreferrer" aria-label="Open Watches Product Grid live demo">
+              <img src="image/project3.jpg" alt="Collection of watches shown in a product grid">
+              <span class="project-number">03</span>
+            </a>
+            <div class="portfolio-project-content">
+              <p class="project-category">Product Showcase</p>
+              <h3>Watches Product Grid</h3>
+              <p>A carefully composed product grid that presents a watch collection with crisp, balanced detail.</p>
+              <div class="project-actions">
+                <a class="text-link" href="https://tabarktamer2-gif.github.io/task-css-8/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Let's talk</p>
+          <h2 id="contact-title">Have a good idea? <span>Let's make it real.</span></h2>
+          <p class="section-copy">Tell me what you're working on or find me online.</p>
+        </header>
+
+        <div class="contact-layout">
+          <section class="contact-panel" aria-labelledby="contact-form-title">
+            <h3 id="contact-form-title">Send a Message</h3>
+            <form class="contact-form" method="post" aria-describedby="form-note">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="button" type="submit">Submit</button>
+              <p class="form-note" id="form-note">
+                This form is a frontend interface and is not connected to a message service yet.
+              </p>
+            </form>
+          </section>
+
+          <aside class="contact-aside">
+            <p class="eyebrow">Find me online</p>
+            <h3>Let's connect.</h3>
+            <p class="section-copy">I'm always happy to connect, share ideas, and talk about thoughtful web experiences.</p>
+            <div class="social-links">
+              <a class="social-link" href="https://www.linkedin.com/in/tabark-tamer-30a639421?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span><span aria-hidden="true">↗</span>
+              </a>
+              <a class="social-link" href="https://github.com/tabarktamer2-gif" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span><span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#home"><span class="brand-initial">T.</span> Tamer</a>
+      <p>&copy; 2026 Tabark Tamer Zahran. Designed with intention.</p>
+      <a class="footer-top-link" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
