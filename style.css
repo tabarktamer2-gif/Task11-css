@@ -1084,8 +1084,10 @@ h3 {
   color: var(--text-muted);
 }
 
-.back-to-projects {
-  justify-self: start;
+.project-detail-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
 }
 
 .legacy-contact-layout {
